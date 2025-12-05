@@ -1,0 +1,329 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - banner
+    - generic [ref=e5]:
+      - navigation [ref=e7]:
+        - img "Community Edition"
+        - img "Community Edition"
+        - img "Community Edition"
+        - navigation [ref=e8]:
+          - list [ref=e9]:
+            - listitem [ref=e10]:
+              - link "Explore" [ref=e11] [cursor=pointer]:
+                - /url: "#/home"
+                - generic "Explore" [ref=e14]: 
+                - generic [ref=e15]: Explore
+            - listitem [ref=e16]:
+              - link "Home" [ref=e17] [cursor=pointer]:
+                - /url: "#/dashboard"
+                - generic "Home" [ref=e20]: 
+                - generic [ref=e21]: Home
+            - listitem [ref=e22]:
+              - link "Automation" [ref=e23] [cursor=pointer]:
+                - /url: "#/bots/repository"
+                - generic "Automation" [ref=e26]: 
+                - generic [ref=e27]: Automation
+            - listitem [ref=e28]:
+              - button "AI" [ref=e29] [cursor=pointer]:
+                - generic [ref=e32]: 
+                - generic [ref=e34]: 
+                - generic [ref=e35]: AI
+              - list:
+                - listitem [ref=e36]:
+                  - link "Document Automation" [ref=e37] [cursor=pointer]:
+                    - /url: "#/modules/cognitive/iqbot/pages/learning-instances"
+                    - generic [ref=e39]: Document Automation
+            - listitem [ref=e40]:
+              - button "Activity" [ref=e41] [cursor=pointer]:
+                - generic [ref=e44]: 
+                - generic "Activity" [ref=e46]: 
+                - generic [ref=e47]: Activity
+              - list:
+                - listitem [ref=e48]:
+                  - link "In progress" [ref=e49] [cursor=pointer]:
+                    - /url: "#/activity/inprogress"
+                    - generic [ref=e51]: In progress
+                - listitem [ref=e52]:
+                  - link "Historical" [ref=e53] [cursor=pointer]:
+                    - /url: "#/activity/historical"
+                    - generic [ref=e55]: Historical
+                - listitem
+                - listitem [ref=e56]:
+                  - link "Insights" [ref=e57] [cursor=pointer]:
+                    - /url: /botinsight/
+                    - generic [ref=e59]: Insights
+                    - generic "Open in new window" [ref=e60]: 
+            - listitem [ref=e61]:
+              - button "Manage" [ref=e62] [cursor=pointer]:
+                - generic [ref=e65]: 
+                - generic "Manage" [ref=e67]: 
+                - generic [ref=e68]: Manage
+              - list:
+                - listitem [ref=e69]:
+                  - link "Devices" [ref=e70] [cursor=pointer]:
+                    - /url: "#/devices/mydevices"
+                    - generic [ref=e72]: Devices
+                - listitem
+                - listitem [ref=e73]:
+                  - link "Global values" [ref=e74] [cursor=pointer]:
+                    - /url: "#/bots/globalvalues"
+                    - generic [ref=e76]: Global values
+                - listitem [ref=e77]:
+                  - link "Credentials" [ref=e78] [cursor=pointer]:
+                    - /url: "#/bots/credentials"
+                    - generic [ref=e80]: Credentials
+                - listitem [ref=e81]:
+                  - link "Packages" [ref=e82] [cursor=pointer]:
+                    - /url: "#/bots/packages"
+                    - generic [ref=e84]: Packages
+            - listitem [ref=e85]:
+              - button "Administration" [ref=e86] [cursor=pointer]:
+                - generic [ref=e89]: 
+                - generic "Administration" [ref=e91]: 
+                - generic [ref=e92]: Administration
+              - list:
+                - listitem [ref=e93]:
+                  - link "Users" [ref=e94] [cursor=pointer]:
+                    - /url: "#/admin/users"
+                    - generic [ref=e96]: Users
+        - navigation [ref=e97]:
+          - button "TC tanvigupta848@gmail.com" [ref=e100] [cursor=pointer]:
+            - generic [ref=e104]: TC
+            - generic [ref=e105]: tanvigupta848@gmail.com
+          - generic [ref=e106]:
+            - button "" [ref=e108] [cursor=pointer]:
+              - generic [ref=e109]:
+                - generic "Help center": 
+            - button "Device Settings" [ref=e111] [cursor=pointer]:
+              - generic [ref=e112]:
+                - img "Device Settings":
+                  - generic: 
+                  - generic:
+                    - generic:
+                      - img
+            - button "Expand" [ref=e113] [cursor=pointer]
+      - generic [ref=e114]:
+        - banner [ref=e115]:
+          - generic [ref=e116]:
+            - generic [ref=e118]: 
+            - generic [ref=e119]:
+              - link "Upgrade to Enterprise" [ref=e120] [cursor=pointer]:
+                - /url: https://info.automationanywhere.com/community-edition-upgrade.html
+              - generic "Open in new window" [ref=e121]: 
+              - text: Advanced automation capabilities to unleash your organization’s full potential.
+            - generic [ref=e123] [cursor=pointer]: 
+        - iframe [ref=e127]:
+          - generic [ref=f3e3]:
+            - generic [ref=f3e5]:
+              - generic [ref=f3e7] [cursor=pointer]:
+                - generic [ref=f3e8]: 
+                - text: FormBot_1764932339774
+              - generic [ref=f3e9]:
+                - button "preview" [ref=f3e12] [cursor=pointer]:
+                  - generic "Preview" [ref=f3e13]:
+                    - generic [ref=f3e14]: Preview
+                - button "cancel" [ref=f3e17] [cursor=pointer]:
+                  - generic "Close" [ref=f3e18]:
+                    - generic [ref=f3e19]: Close
+                - button "save" [ref=f3e22]:
+                  - generic "Save" [ref=f3e23]:
+                    - generic [ref=f3e24]: Save
+            - generic [ref=f3e28]:
+              - generic [ref=f3e31]:
+                - banner [ref=f3e32]:
+                  - button "Form" [ref=f3e34]:
+                    - generic "Form" [ref=f3e36]:
+                      - generic [ref=f3e37]: Form
+                - generic [ref=f3e39]:
+                  - generic [ref=f3e40]:
+                    - button "Layout" [ref=f3e41]:
+                      - generic "Layout":
+                        - generic: Layout
+                    - generic [ref=f3e42]:
+                      - button " BlankSpace" [ref=f3e45]:
+                        - generic [ref=f3e47]: 
+                        - generic "BlankSpace" [ref=f3e48]:
+                          - generic [ref=f3e49]: BlankSpace
+                      - button " Row" [ref=f3e52]:
+                        - generic [ref=f3e54]: 
+                        - generic "Row" [ref=f3e55]:
+                          - generic [ref=f3e56]: Row
+                  - generic [ref=f3e57]:
+                    - button "Elements" [ref=f3e58]:
+                      - generic "Elements":
+                        - generic: Elements
+                    - generic [ref=f3e59]:
+                      - button " Button" [ref=f3e62]:
+                        - generic [ref=f3e64]: 
+                        - generic "Button" [ref=f3e65]:
+                          - generic [ref=f3e66]: Button
+                      - button " Checkbox" [ref=f3e69]:
+                        - generic [ref=f3e71]: 
+                        - generic "Checkbox" [ref=f3e72]:
+                          - generic [ref=f3e73]: Checkbox
+                      - button " Date" [ref=f3e76]:
+                        - generic [ref=f3e78]: 
+                        - generic "Date" [ref=f3e79]:
+                          - generic [ref=f3e80]: Date
+                      - button " Document" [ref=f3e83]:
+                        - generic [ref=f3e85]: 
+                        - generic "Document" [ref=f3e86]:
+                          - generic [ref=f3e87]: Document
+                      - button " Dropdown" [ref=f3e90]:
+                        - generic [ref=f3e92]: 
+                        - generic "Dropdown" [ref=f3e93]:
+                          - generic [ref=f3e94]: Dropdown
+                      - button " Dropdown Multi-Select" [ref=f3e97]:
+                        - generic [ref=f3e99]: 
+                        - generic "Dropdown Multi-Select" [ref=f3e100]:
+                          - generic [ref=f3e101]: Dropdown Multi-Select
+                      - button " Dynamic Area" [ref=f3e104]:
+                        - generic [ref=f3e106]: 
+                        - generic "Dynamic Area" [ref=f3e107]:
+                          - generic [ref=f3e108]: Dynamic Area
+                      - button " Formula" [ref=f3e111]:
+                        - generic [ref=f3e113]: 
+                        - generic "Formula" [ref=f3e114]:
+                          - generic [ref=f3e115]: Formula
+                      - button " Hyperlink" [ref=f3e118]:
+                        - generic [ref=f3e120]: 
+                        - generic "Hyperlink" [ref=f3e121]:
+                          - generic [ref=f3e122]: Hyperlink
+                      - button " Image" [ref=f3e125]:
+                        - generic [ref=f3e127]: 
+                        - generic "Image" [ref=f3e128]:
+                          - generic [ref=f3e129]: Image
+                      - button " Label" [ref=f3e132]:
+                        - generic [ref=f3e134]: 
+                        - generic "Label" [ref=f3e135]:
+                          - generic [ref=f3e136]: Label
+                      - button " Number" [ref=f3e139]:
+                        - generic [ref=f3e141]: 
+                        - generic "Number" [ref=f3e142]:
+                          - generic [ref=f3e143]: Number
+                      - button " Password" [ref=f3e146]:
+                        - generic [ref=f3e148]: 
+                        - generic "Password" [ref=f3e149]:
+                          - generic [ref=f3e150]: Password
+                      - button " Radio Button" [ref=f3e153]:
+                        - generic [ref=f3e155]: 
+                        - generic "Radio Button" [ref=f3e156]:
+                          - generic [ref=f3e157]: Radio Button
+                      - button " Rich Text Editor" [ref=f3e160]:
+                        - generic [ref=f3e162]: 
+                        - generic "Rich Text Editor" [ref=f3e163]:
+                          - generic [ref=f3e164]: Rich Text Editor
+                      - button " Select File" [ref=f3e167]:
+                        - generic [ref=f3e169]: 
+                        - generic "Select File" [ref=f3e170]:
+                          - generic [ref=f3e171]: Select File
+                      - button " Select Folder" [ref=f3e174]:
+                        - generic [ref=f3e176]: 
+                        - generic "Select Folder" [ref=f3e177]:
+                          - generic [ref=f3e178]: Select Folder
+                      - button " Snapshot" [ref=f3e181]:
+                        - generic [ref=f3e183]: 
+                        - generic "Snapshot" [ref=f3e184]:
+                          - generic [ref=f3e185]: Snapshot
+                      - button " Table" [ref=f3e188]:
+                        - generic [ref=f3e190]: 
+                        - generic "Table" [ref=f3e191]:
+                          - generic [ref=f3e192]: Table
+                      - button " Text Area" [ref=f3e195]:
+                        - generic [ref=f3e197]: 
+                        - generic "Text Area" [ref=f3e198]:
+                          - generic [ref=f3e199]: Text Area
+                      - button " Text Box" [ref=f3e202]:
+                        - generic [ref=f3e204]: 
+                        - generic "Text Box" [ref=f3e205]:
+                          - generic [ref=f3e206]: Text Box
+                      - button " Time" [ref=f3e209]:
+                        - generic [ref=f3e211]: 
+                        - generic "Time" [ref=f3e212]:
+                          - generic [ref=f3e213]: Time
+              - button "Toggle Palette" [ref=f3e216] [cursor=pointer]:
+                - generic:
+                  - generic: 
+              - generic [ref=f3e218]:
+                - generic [ref=f3e221]:
+                  - button "Copy item" [ref=f3e222]:
+                    - generic: 
+                  - button "Cut item" [ref=f3e223]:
+                    - generic: 
+                  - button "Paste item" [ref=f3e224]:
+                    - generic: 
+                - generic [ref=f3e234]: Powered by Automation Anywhere
+              - button "Toggle Details" [ref=f3e239] [cursor=pointer]:
+                - generic:
+                  - generic: 
+              - generic [ref=f3e240]:
+                - tablist [ref=f3e241]:
+                  - tab "Properties" [selected] [ref=f3e242]
+                  - tab "[object Object]" [ref=f3e243] [cursor=pointer]:
+                    - generic [ref=f3e244]: Form rules (0)
+                - generic [ref=f3e246]:
+                  - banner [ref=f3e247]:
+                    - generic "Properties - Form" [ref=f3e249]:
+                      - generic [ref=f3e250]: Properties - Form
+                    - button "Reset" [ref=f3e253] [cursor=pointer]:
+                      - generic "Reset" [ref=f3e254]:
+                        - generic [ref=f3e255]: Reset
+                  - generic [ref=f3e257]:
+                    - generic [ref=f3e261]:
+                      - generic [ref=f3e264]: Form name
+                      - textbox "Form name" [ref=f3e268]: Form title
+                    - generic [ref=f3e275]: Formatting
+                    - generic [ref=f3e276]:
+                      - generic [ref=f3e279]:
+                        - generic [ref=f3e282]: Font name
+                        - generic [ref=f3e284]:
+                          - textbox [ref=f3e285]
+                          - generic [ref=f3e287]:
+                            - textbox [ref=f3e290]
+                            - generic "System default" [ref=f3e296]:
+                              - generic [ref=f3e297]: System default
+                            - button "" [ref=f3e299] [cursor=pointer]:
+                              - generic [ref=f3e300]: 
+                      - generic [ref=f3e303]:
+                        - generic [ref=f3e306]: Font size
+                        - generic [ref=f3e308]:
+                          - textbox [ref=f3e309]
+                          - generic [ref=f3e311]:
+                            - textbox [ref=f3e314]
+                            - generic "Medium" [ref=f3e320]:
+                              - generic [ref=f3e321]: Medium
+                            - button "" [ref=f3e323] [cursor=pointer]:
+                              - generic [ref=f3e324]: 
+                    - generic [ref=f3e331]: Dimensions
+                    - generic [ref=f3e335]:
+                      - generic [ref=f3e338]: Width
+                      - generic [ref=f3e340]:
+                        - textbox "Width" [ref=f3e342]: "600"
+                        - text:  
+                    - generic [ref=f3e346]:
+                      - generic [ref=f3e353]: Logos in footer
+                      - radiogroup [ref=f3e358]:
+                        - radio "No Logo" [ref=f3e359] [cursor=pointer]:
+                          - generic "No Logo" [ref=f3e361]:
+                            - generic [ref=f3e362]: No Logo
+                        - radio "One Logo" [ref=f3e363] [cursor=pointer]:
+                          - generic "One Logo" [ref=f3e365]:
+                            - generic [ref=f3e366]: One Logo
+                        - radio "Two Logos" [ref=f3e367] [cursor=pointer]:
+                          - generic "Two Logos" [ref=f3e369]:
+                            - generic [ref=f3e370]: Two Logos
+                    - generic [ref=f3e374]:
+                      - generic [ref=f3e378]: Hidden elements
+                      - generic [ref=f3e379]:
+                        - generic [ref=f3e385]: Create a reference for hidden elements
+                        - banner [ref=f3e387]:
+                          - button [expanded] [ref=f3e389]
+                          - textbox [ref=f3e393]:
+                            - /placeholder: search
+                        - generic [ref=f3e397]: 
+  - button "Open Resource Center, 9 new notification" [ref=e128] [cursor=pointer]:
+    - generic [ref=e130]: "9"
+```
